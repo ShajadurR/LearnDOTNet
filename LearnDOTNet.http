@@ -1,0 +1,31 @@
+@LearnDOTNet_HostAddress = http://localhost:5038
+
+GET http://localhost:5038/v1/api/categories
+###
+GET http://localhost:5038/v1/api/categories/8d21a377-9772-4004-b771-81756da43f8a
+###
+
+POST http://localhost:5038/v1/api/categories
+Content-Type: application/json
+
+{
+    "name": "Home & Kitchen",
+    "slug": "home-kitchen",
+    "discription": "Items for home improvement,kitchen tools, and appliances."
+}
+
+
+###
+
+PUT http://localhost:5038/v1/api/categories/8d21a377-9772-4004-b771-81756da43f8a
+Content-Type: application/json
+
+{
+    "name": "Kitchen",
+    "discription": "Dkitchen tool"
+}
+
+
+###
+
+DELETE http://localhost:5038/v1/api/categories/8d21a377-9772-4004-b771-81756da43f8a
